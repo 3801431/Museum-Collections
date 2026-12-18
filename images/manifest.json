@@ -88,6 +88,87 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/1995/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "1995"
+                ]
+            },
+            "height": 2186,
+            "width": 1800,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/1995/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/1995/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/1995/full/max/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 57,
+                                                "height": 69
+                                            },
+                                            {
+                                                "width": 113,
+                                                "height": 137
+                                            },
+                                            {
+                                                "width": 225,
+                                                "height": 274
+                                            },
+                                            {
+                                                "width": 450,
+                                                "height": 547
+                                            },
+                                            {
+                                                "width": 900,
+                                                "height": 1093
+                                            },
+                                            {
+                                                "width": 1800,
+                                                "height": 2186
+                                            }
+                                        ],
+                                        "profile": "level0",
+                                        "width": 1800,
+                                        "id": "https://3801431.github.io/Museum-Collections/images/1995",
+                                        "type": "ImageService3",
+                                        "@context": "http://iiif.io/api/image/3/context.json",
+                                        "height": 2186
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/1995/canvas/"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
