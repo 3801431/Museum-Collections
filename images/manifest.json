@@ -97,8 +97,8 @@
                     "1995"
                 ]
             },
-            "height": 2186,
-            "width": 1800,
+            "height": 2400,
+            "width": 3300,
             "items": [
                 {
                     "id": "https://3801431.github.io/Museum-Collections/images/1995/annotation/AnnoPage",
@@ -130,36 +130,36 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 57,
-                                                "height": 69
+                                                "width": 104,
+                                                "height": 75
                                             },
                                             {
-                                                "width": 113,
-                                                "height": 137
+                                                "width": 207,
+                                                "height": 150
                                             },
                                             {
-                                                "width": 225,
-                                                "height": 274
+                                                "width": 413,
+                                                "height": 300
                                             },
                                             {
-                                                "width": 450,
-                                                "height": 547
+                                                "width": 825,
+                                                "height": 600
                                             },
                                             {
-                                                "width": 900,
-                                                "height": 1093
+                                                "width": 1650,
+                                                "height": 1200
                                             },
                                             {
-                                                "width": 1800,
-                                                "height": 2186
+                                                "width": 3300,
+                                                "height": 2400
                                             }
                                         ],
                                         "profile": "level0",
-                                        "width": 1800,
+                                        "width": 3300,
                                         "id": "https://3801431.github.io/Museum-Collections/images/1995",
                                         "type": "ImageService3",
                                         "@context": "http://iiif.io/api/image/3/context.json",
-                                        "height": 2186
+                                        "height": 2400
                                     }
                                 ],
                                 "format": "image/jpeg"
