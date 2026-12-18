@@ -1,0 +1,33 @@
+{
+  "tiles" : [ {
+    "scaleFactors" : [ 32, 16, 8, 4, 2, 1 ],
+    "width" : 1024,
+    "height" : 1024
+  } ],
+  "protocol" : "http://iiif.io/api/image",
+  "sizes" : [ {
+    "width" : 95,
+    "height" : 119
+  }, {
+    "width" : 189,
+    "height" : 238
+  }, {
+    "width" : 378,
+    "height" : 476
+  }, {
+    "width" : 755,
+    "height" : 952
+  }, {
+    "width" : 1509,
+    "height" : 1904
+  }, {
+    "width" : 3018,
+    "height" : 3808
+  } ],
+  "profile" : "level0",
+  "width" : 3018,
+  "id" : "https://3801431.github.io/Museum-Collections/images/1904",
+  "type" : "ImageService3",
+  "@context" : "http://iiif.io/api/image/3/context.json",
+  "height" : 3808
+}
