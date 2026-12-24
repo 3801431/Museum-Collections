@@ -1222,6 +1222,249 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/ID462-791x1024/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "ID462-791x1024"
+                ]
+            },
+            "height": 1024,
+            "width": 791,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/ID462-791x1024/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/ID462-791x1024/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/ID462-791x1024/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 25,
+                                                "height": 32
+                                            },
+                                            {
+                                                "width": 50,
+                                                "height": 64
+                                            },
+                                            {
+                                                "width": 99,
+                                                "height": 128
+                                            },
+                                            {
+                                                "width": 198,
+                                                "height": 256
+                                            },
+                                            {
+                                                "width": 396,
+                                                "height": 512
+                                            },
+                                            {
+                                                "width": 791,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 791,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/ID462-791x1024",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1024,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/ID462-791x1024/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/ID457-810x1024/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "ID457-810x1024"
+                ]
+            },
+            "height": 1024,
+            "width": 810,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/ID457-810x1024/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/ID457-810x1024/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/ID457-810x1024/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 26,
+                                                "height": 32
+                                            },
+                                            {
+                                                "width": 51,
+                                                "height": 64
+                                            },
+                                            {
+                                                "width": 102,
+                                                "height": 128
+                                            },
+                                            {
+                                                "width": 203,
+                                                "height": 256
+                                            },
+                                            {
+                                                "width": 405,
+                                                "height": 512
+                                            },
+                                            {
+                                                "width": 810,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 810,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/ID457-810x1024",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1024,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/ID457-810x1024/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/ID456-763x1024/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "ID456-763x1024"
+                ]
+            },
+            "height": 1024,
+            "width": 763,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/ID456-763x1024/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/ID456-763x1024/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/ID456-763x1024/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 24,
+                                                "height": 32
+                                            },
+                                            {
+                                                "width": 48,
+                                                "height": 64
+                                            },
+                                            {
+                                                "width": 96,
+                                                "height": 128
+                                            },
+                                            {
+                                                "width": 191,
+                                                "height": 256
+                                            },
+                                            {
+                                                "width": 382,
+                                                "height": 512
+                                            },
+                                            {
+                                                "width": 763,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 763,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/ID456-763x1024",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1024,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/ID456-763x1024/canvas/"
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
