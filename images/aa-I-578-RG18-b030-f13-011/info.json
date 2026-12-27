@@ -1,0 +1,32 @@
+{
+  "tiles" : [ {
+    "scaleFactors" : [ 32, 16, 8, 4, 2, 1 ],
+    "width" : 1024,
+    "height" : 1024
+  } ],
+  "protocol" : "http://iiif.io/api/image",
+  "sizes" : [ {
+    "width" : 94,
+    "height" : 68
+  }, {
+    "width" : 187,
+    "height" : 135
+  }, {
+    "width" : 373,
+    "height" : 270
+  }, {
+    "width" : 745,
+    "height" : 539
+  }, {
+    "width" : 1490,
+    "height" : 1078
+  }, {
+    "width" : 2980,
+    "height" : 2155
+  } ],
+  "profile" : "http://iiif.io/api/image/2/level0.json",
+  "width" : 2980,
+  "@id" : "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b030-f13-011",
+  "@context" : "http://iiif.io/api/image/2/context.json",
+  "height" : 2155
+}
