@@ -97,8 +97,8 @@
                     "1995"
                 ]
             },
-            "height": 2186,
-            "width": 1800,
+            "height": 2482,
+            "width": 3073,
             "items": [
                 {
                     "id": "https://3801431.github.io/Museum-Collections/images/1995/annotation/AnnoPage",
@@ -130,36 +130,36 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 57,
-                                                "height": 69
+                                                "width": 97,
+                                                "height": 78
                                             },
                                             {
-                                                "width": 113,
-                                                "height": 137
+                                                "width": 193,
+                                                "height": 156
                                             },
                                             {
-                                                "width": 225,
-                                                "height": 274
+                                                "width": 385,
+                                                "height": 311
                                             },
                                             {
-                                                "width": 450,
-                                                "height": 547
+                                                "width": 769,
+                                                "height": 621
                                             },
                                             {
-                                                "width": 900,
-                                                "height": 1093
+                                                "width": 1537,
+                                                "height": 1241
                                             },
                                             {
-                                                "width": 1800,
-                                                "height": 2186
+                                                "width": 3073,
+                                                "height": 2482
                                             }
                                         ],
                                         "profile": "level0",
-                                        "width": 1800,
+                                        "width": 3073,
                                         "id": "https://3801431.github.io/Museum-Collections/images/1995",
                                         "type": "ImageService3",
                                         "@context": "http://iiif.io/api/image/3/context.json",
-                                        "height": 2186
+                                        "height": 2482
                                     }
                                 ],
                                 "format": "image/jpeg"
@@ -1953,26 +1953,26 @@
             ]
         },
         {
-            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/canvas/",
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/canvas/",
             "type": "Canvas",
             "label": {
                 "none": [
-                    "aa-I-578-RG18-b130-f32-002"
+                    "aa-I-578-RG18-b041-f13-005"
                 ]
             },
-            "height": 2019,
-            "width": 3442,
+            "height": 1488,
+            "width": 2268,
             "items": [
                 {
-                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/annotation/AnnoPage",
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/annotation/AnnoPage",
                     "type": "AnnotationPage",
                     "items": [
                         {
-                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/annotation/",
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/annotation/",
                             "type": "Annotation",
                             "motivation": "painting",
                             "body": {
-                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/full/full/0/default.jpg",
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/full/full/0/default.jpg",
                                 "type": "Image",
                                 "service": [
                                     {
@@ -1993,41 +1993,122 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 108,
-                                                "height": 64
+                                                "width": 71,
+                                                "height": 47
                                             },
                                             {
-                                                "width": 216,
-                                                "height": 127
+                                                "width": 142,
+                                                "height": 93
                                             },
                                             {
-                                                "width": 431,
-                                                "height": 253
+                                                "width": 284,
+                                                "height": 186
                                             },
                                             {
-                                                "width": 861,
-                                                "height": 505
+                                                "width": 567,
+                                                "height": 372
                                             },
                                             {
-                                                "width": 1721,
-                                                "height": 1010
+                                                "width": 1134,
+                                                "height": 744
                                             },
                                             {
-                                                "width": 3442,
-                                                "height": 2019
+                                                "width": 2268,
+                                                "height": 1488
                                             }
                                         ],
                                         "profile": "http://iiif.io/api/image/2/level0.json",
-                                        "width": 3442,
-                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002",
+                                        "width": 2268,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005",
                                         "@context": "http://iiif.io/api/image/2/context.json",
-                                        "height": 2019,
+                                        "height": 1488,
                                         "@type": "ImageService2"
                                     }
                                 ],
                                 "format": "image/jpeg"
                             },
-                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/canvas/"
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-I-578-RG18-b041-f13-019"
+                ]
+            },
+            "height": 1996,
+            "width": 2861,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 90,
+                                                "height": 63
+                                            },
+                                            {
+                                                "width": 179,
+                                                "height": 125
+                                            },
+                                            {
+                                                "width": 358,
+                                                "height": 250
+                                            },
+                                            {
+                                                "width": 716,
+                                                "height": 499
+                                            },
+                                            {
+                                                "width": 1431,
+                                                "height": 998
+                                            },
+                                            {
+                                                "width": 2861,
+                                                "height": 1996
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 2861,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1996,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/canvas/"
                         }
                     ]
                 }
@@ -2196,26 +2277,26 @@
             ]
         },
         {
-            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/canvas/",
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/canvas/",
             "type": "Canvas",
             "label": {
                 "none": [
-                    "aa-I-578-RG18-b041-f13-005"
+                    "aa-I-578-RG18-b130-f32-002"
                 ]
             },
-            "height": 1488,
-            "width": 2268,
+            "height": 2019,
+            "width": 3442,
             "items": [
                 {
-                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/annotation/AnnoPage",
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/annotation/AnnoPage",
                     "type": "AnnotationPage",
                     "items": [
                         {
-                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/annotation/",
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/annotation/",
                             "type": "Annotation",
                             "motivation": "painting",
                             "body": {
-                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/full/full/0/default.jpg",
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/full/full/0/default.jpg",
                                 "type": "Image",
                                 "service": [
                                     {
@@ -2236,67 +2317,67 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 71,
-                                                "height": 47
+                                                "width": 108,
+                                                "height": 64
                                             },
                                             {
-                                                "width": 142,
-                                                "height": 93
+                                                "width": 216,
+                                                "height": 127
                                             },
                                             {
-                                                "width": 284,
-                                                "height": 186
+                                                "width": 431,
+                                                "height": 253
                                             },
                                             {
-                                                "width": 567,
-                                                "height": 372
+                                                "width": 861,
+                                                "height": 505
                                             },
                                             {
-                                                "width": 1134,
-                                                "height": 744
+                                                "width": 1721,
+                                                "height": 1010
                                             },
                                             {
-                                                "width": 2268,
-                                                "height": 1488
+                                                "width": 3442,
+                                                "height": 2019
                                             }
                                         ],
                                         "profile": "http://iiif.io/api/image/2/level0.json",
-                                        "width": 2268,
-                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005",
+                                        "width": 3442,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002",
                                         "@context": "http://iiif.io/api/image/2/context.json",
-                                        "height": 1488,
+                                        "height": 2019,
                                         "@type": "ImageService2"
                                     }
                                 ],
                                 "format": "image/jpeg"
                             },
-                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-005/canvas/"
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b130-f32-002/canvas/"
                         }
                     ]
                 }
             ]
         },
         {
-            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/canvas/",
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-010/canvas/",
             "type": "Canvas",
             "label": {
                 "none": [
-                    "aa-I-578-RG18-b041-f13-019"
+                    "aa-I-578-RG18-b053-f32-010"
                 ]
             },
-            "height": 1996,
-            "width": 2861,
+            "height": 1980,
+            "width": 2642,
             "items": [
                 {
-                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/annotation/AnnoPage",
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-010/annotation/AnnoPage",
                     "type": "AnnotationPage",
                     "items": [
                         {
-                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/annotation/",
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-010/annotation/",
                             "type": "Annotation",
                             "motivation": "painting",
                             "body": {
-                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/full/full/0/default.jpg",
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-010/full/full/0/default.jpg",
                                 "type": "Image",
                                 "service": [
                                     {
@@ -2317,41 +2398,284 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 90,
-                                                "height": 63
+                                                "width": 83,
+                                                "height": 62
                                             },
                                             {
-                                                "width": 179,
-                                                "height": 125
+                                                "width": 166,
+                                                "height": 124
                                             },
                                             {
-                                                "width": 358,
-                                                "height": 250
+                                                "width": 331,
+                                                "height": 248
                                             },
                                             {
-                                                "width": 716,
-                                                "height": 499
+                                                "width": 661,
+                                                "height": 495
                                             },
                                             {
-                                                "width": 1431,
-                                                "height": 998
+                                                "width": 1321,
+                                                "height": 990
                                             },
                                             {
-                                                "width": 2861,
-                                                "height": 1996
+                                                "width": 2642,
+                                                "height": 1980
                                             }
                                         ],
                                         "profile": "http://iiif.io/api/image/2/level0.json",
-                                        "width": 2861,
-                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019",
+                                        "width": 2642,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-010",
                                         "@context": "http://iiif.io/api/image/2/context.json",
-                                        "height": 1996,
+                                        "height": 1980,
                                         "@type": "ImageService2"
                                     }
                                 ],
                                 "format": "image/jpeg"
                             },
-                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b041-f13-019/canvas/"
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-010/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-026/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-I-578-RG18-b053-f32-026"
+                ]
+            },
+            "height": 3492,
+            "width": 4259,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-026/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-026/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-026/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 134,
+                                                "height": 110
+                                            },
+                                            {
+                                                "width": 267,
+                                                "height": 219
+                                            },
+                                            {
+                                                "width": 533,
+                                                "height": 437
+                                            },
+                                            {
+                                                "width": 1065,
+                                                "height": 873
+                                            },
+                                            {
+                                                "width": 2130,
+                                                "height": 1746
+                                            },
+                                            {
+                                                "width": 4259,
+                                                "height": 3492
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 4259,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-026",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 3492,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-026/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b052-f21-009/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-I-578-RG18-b052-f21-009"
+                ]
+            },
+            "height": 1978,
+            "width": 2781,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b052-f21-009/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b052-f21-009/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b052-f21-009/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 87,
+                                                "height": 62
+                                            },
+                                            {
+                                                "width": 174,
+                                                "height": 124
+                                            },
+                                            {
+                                                "width": 348,
+                                                "height": 248
+                                            },
+                                            {
+                                                "width": 696,
+                                                "height": 495
+                                            },
+                                            {
+                                                "width": 1391,
+                                                "height": 989
+                                            },
+                                            {
+                                                "width": 2781,
+                                                "height": 1978
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 2781,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b052-f21-009",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1978,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b052-f21-009/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-008/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "aa-I-578-RG18-b053-f32-008"
+                ]
+            },
+            "height": 1951,
+            "width": 2907,
+            "items": [
+                {
+                    "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-008/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-008/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-008/full/full/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 91,
+                                                "height": 61
+                                            },
+                                            {
+                                                "width": 182,
+                                                "height": 122
+                                            },
+                                            {
+                                                "width": 364,
+                                                "height": 244
+                                            },
+                                            {
+                                                "width": 727,
+                                                "height": 488
+                                            },
+                                            {
+                                                "width": 1454,
+                                                "height": 976
+                                            },
+                                            {
+                                                "width": 2907,
+                                                "height": 1951
+                                            }
+                                        ],
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 2907,
+                                        "@id": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-008",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 1951,
+                                        "@type": "ImageService2"
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://3801431.github.io/Museum-Collections/images/aa-I-578-RG18-b053-f32-008/canvas/"
                         }
                     ]
                 }
